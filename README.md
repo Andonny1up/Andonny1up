@@ -1,50 +1,64 @@
-<h1 align="center">Hola, soy Andoni Barba 👋</h1>
+<h1 align="center">Hi, I'm Andoni Barba</h1>
 
-### System engineer and full-stack web developer
+<p align="center">
+  <strong>Systems Engineer · Node.js Backend &amp; Full Stack Developer</strong><br/>
+  Building scalable REST APIs, multi-tenant SaaS platforms, and production payment integrations.
+</p>
 
+<p align="center">
+  <a href="https://andoni.codigosimple.dev/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-andoni.codigosimple.dev-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/andoni-barba-noe/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-andoni--barba--noe-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:andoni1barba@gmail.com">
+    <img src="https://img.shields.io/badge/Email-andoni1barba%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
-## 🚀 Acerca de mí
-Soy ingeniero de sistemas especializado en desarrollo de software web.
+---
 
-<!-- ## 👯 Colaboraciones
-Estoy buscando colaborar en... -->
+### About Me
 
+- Systems Engineer with **3+ years of experience** focused on **Backend development with Node.js, Express, and TypeScript**, complemented by React frontend engineering.
+- Experienced designing **multi-tenant SaaS architectures**, relational database schemas (**PostgreSQL, MySQL, Prisma ORM**), granular **RBAC**, and authentication flows (**JWT, Google OAuth 2.0**).
+- Hands-on experience with real-world integrations: **Bank QR Payment APIs (BCP Bank)**, **WhatsApp Business API (WABA)**, **Resend** transactional emails, and **S3 / Cloudflare R2** storage.
+- Comfortable owning deployments end-to-end on **Linux servers** using **Nginx (reverse proxy)**, **Docker**, and **Coolify**.
+- **ICPC South America/South Regional Finalist** (competitive programming) and former university lecturer in Operating Systems Administration.
 
-## 🛠 Habilidades
+---
 
-### Backend
-[![My Skills Backend](https://skillicons.dev/icons?i=django,laravel)]()
+### Tech Stack
 
-### Frotend
-[![My Skills Frotend](https://skillicons.dev/icons?i=js,html,css,bootstrap,react)]()
+**Core Backend & Databases**
 
-### Bases de Datos
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
-![PostGreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+[![Backend and Databases](https://skillicons.dev/icons?i=nodejs,ts,express,prisma,postgres,mysql)](https://skillicons.dev)
 
-### Otras tecnologias
-![JQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![D ocean](https://img.shields.io/badge/Digital_Ocean-0080FF?style=for-the-badge&logo=DigitalOcean&logoColor=white)
+**Infrastructure & Deployment**
 
-## ⚡ Datos divertidos
-No lo se, tu dime.
+[![Infrastructure and Deployment](https://skillicons.dev/icons?i=linux,nginx,docker,git,github,gitlab,vercel)](https://skillicons.dev)
 
+**Frontend & Additional Production Stacks**
 
-## 🌐 Encuéntrame en
-Puedes seguirme en estas plataformas:
+[![Frontend and Additional Stacks](https://skillicons.dev/icons?i=react,tailwind,py,django,rails,laravel)](https://skillicons.dev)
 
-[![YouTube](https://img.shields.io/badge/YouTube-@AndoniBarba-101010?style=for-the-badge&logo=youtube&logoColor=white&labelColor=FF0000)](https://youtube.com/@andonibarba)
-[![Facebook](https://img.shields.io/badge/Facebook-@AndoniBarb-101010?style=for-the-badge&logo=facebook&logoColor=white&labelColor=1877F2)](https://www.facebook.com/andonibar)
-[![EX](https://img.shields.io/badge/X-@AndoniBarba-101010?style=for-the-badge&logoColor=white&labelColor=000000)](https://twitter.com/AndoniBarba)
-<!-- [![Instagram](https://img.shields.io/badge/Instagram-Andoni_Barba-101010?style=for-the-badge&logo=instagram&logoColor=white&labelColor=E4405F)]() -->
+---
 
-## 📫 Cómo contactarme
+### Featured Production Projects
 
-![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)
-![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)
+| Project | Stack | Highlights | Live |
+| :--- | :--- | :--- | :--- |
+| **Simple Inventory Platform** | `Node.js` `Express 5` `TypeScript` `Prisma` `MySQL` `Zod` `React` | Multi-tenant SaaS API in layered architecture with tenant isolation, weighted-average-cost Kardex, batch tracking, granular RBAC, audit logs, and SuperAdmin console. | [inventory.codigosimple.dev](https://inventory.codigosimple.dev/) |
+| **Simple English** | `Node.js` `Express 5` `TypeScript` `Prisma` `PostgreSQL` `React` | Modular REST API inspired by Clean Architecture, integrating Google OAuth 2.0, Resend transactional emails, CEFR learning paths, and Cloudflare R2 / S3 audio delivery. | [english.codigosimple.dev](https://english.codigosimple.dev/) |
+| **BCP Bank QR Payment Microservice** | `Node.js` `Express` `REST APIs` | Dynamic QR billing microservice integrated with BCP Bank's API, certified from sandbox testing through production release. | *Private / Fintech* |
 
+---
 
+### Contact
 
+If you'd like to talk about backend engineering, integrations, or remote opportunities:
+
+- **LinkedIn:** [linkedin.com/in/andoni-barba-noe](https://www.linkedin.com/in/andoni-barba-noe/)
+- **Email:** [andoni1barba@gmail.com](mailto:andoni1barba@gmail.com)
+- **Portfolio:** [andoni.codigosimple.dev](https://andoni.codigosimple.dev/)
